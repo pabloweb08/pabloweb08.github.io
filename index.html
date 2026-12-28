@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pablo Henrique | Editor de vídeo e motion</title>
+<meta name="description" content="Portfólio do Pablo Henrique, editor de vídeo e motion. YouTube, Reels, VSLs e criativos.">
+<meta property="og:title" content="Pablo Henrique | Editor de vídeo e motion">
+<meta property="og:description" content="Vídeos de YouTube, Reels e peças em 3D.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231f5cff'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body id="topo">
+<a class="pular" href="#trabalhos">Ir para os trabalhos</a>
+
+<header class="nav">
+  <a class="marca" href="#topo"><img src="avatar.jpg" alt="" width="38" height="38">Pablo</a>
+  <nav aria-label="Principal">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#processo">Processo</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn escuro" href="#contato">Contato</a>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="status" id="status" hidden><i></i>Disponível para novos projetos</p>
+    <h1>Edição que segura <em>até o último segundo</em></h1>
+    <p class="sub">Edito YouTube, Reels, VSLs e criativos para criadores e marcas, com corte limpo, motion 3D e som pensado cena a cena.</p>
+    <p class="acoes"><a class="btn escuro g" href="#trabalhos">Ver trabalhos</a><a class="btn claro g" href="#processo">Como eu trabalho</a></p>
+    <div class="esteira" aria-hidden="true"><div id="esteira"></div></div>
+  </section>
+
+  <section class="clientes" id="clientes" hidden>
+    <h2>Já editei <em>para</em></h2>
+    <ul></ul>
+  </section>
+
+  <section class="faixa" id="trabalhos">
+    <h2>Trabalhos <em>recentes</em></h2>
+    <div class="bloco" id="youtube" hidden>
+      <header><h3>YouTube</h3><p>Vídeos longos. Aqui estão os primeiros 30 segundos, onde a pessoa decide se fica.</p></header>
+      <div class="grade"></div>
+    </div>
+    <div class="bloco" id="reels" hidden>
+      <header><h3>Reels e Shorts</h3><p>Talking Head, Motion Design e Podcast, com ritmo rápido e texto que acompanha a fala.</p></header>
+      <div class="verts"></div>
+    </div>
+    <div class="bloco" id="direct" hidden>
+      <header><h3>Direct Response</h3><p>VSLs e criativos de anúncio, feitos para prender logo no gancho e levar ao clique.</p></header>
+      <div class="verts"></div>
+    </div>
+    <div id="destaque"></div>
+  </section>
+
+  <section class="faixa" id="processo">
+    <h2>Do bruto <em>ao vídeo pronto</em></h2>
+    <ol class="passos">
+      <li><b>Conversa</b><span>Você me conta o objetivo, o estilo, o prazo e as referências.</span></li>
+      <li><b>Material</b><span>Você envia a gravação por link. O original nunca é alterado.</span></li>
+      <li><b>Amostra</b><span>Monto um trecho curto para acertarmos o estilo antes do resto.</span></li>
+      <li><b>Entrega</b><span>Edito o vídeo inteiro, ajusto com você e mando pronto para postar.</span></li>
+    </ol>
+  </section>
+
+  <section class="faixa sobre" id="sobre">
+    <img src="foto.jpg" alt="Pablo Henrique" width="768" height="938" loading="lazy">
+    <div>
+      <h2>Oi, eu sou <em>o Pablo Henrique</em></h2>
+      <p>Sou editor de vídeo e motion, de Heliópolis, São Paulo. Edito há quase dois anos e transformo gravação bruta em vídeo que as pessoas assistem até o fim.</p>
+      <p>Primeiro o corte tem que funcionar sozinho. Só depois entram texto, 3D e som, cada um com um motivo para estar ali.</p>
+      <p class="num"><strong>+1000</strong> vídeos entregues</p>
+    </div>
+  </section>
+
+  <section class="faixa" id="depoimentos" hidden>
+    <h2>O que <em>dizem os clientes</em></h2>
+    <div class="falas"></div>
+  </section>
+
+  <section class="faixa contato" id="contato">
+    <h2>Vamos falar do <em>seu próximo vídeo</em></h2>
+    <div>
+      <p>Me conte o que você grava, onde publica e para quando precisa. Se tiver uma referência de estilo, mande junto.</p>
+      <p class="acoes" id="canais"></p>
+      <p class="aviso" id="aviso" hidden>Só você vê este aviso: faltam seus contatos no arquivo <b>config.js</b>. Os botões aparecem aqui quando eles forem preenchidos.</p>
+    </div>
+  </section>
+
+  <section class="faixa duvidas" id="duvidas">
+    <h2>Dúvidas <em>comuns</em></h2>
+    <div>
+      <details open><summary>Quais formatos você edita?</summary><p>Vídeos horizontais para YouTube, verticais para Reels e Shorts, VSLs, criativos de anúncio, aberturas e peças de motion em 3D.</p></details>
+      <details><summary>Qual é o prazo?</summary><p>Depende da duração e do nível de motion. O prazo é combinado antes de começar.</p></details>
+      <details><summary>Como envio a gravação?</summary><p>Por um link do Google Drive, Dropbox ou WeTransfer. Se o áudio foi gravado separado, envie os dois: eu sincronizo.</p></details>
+      <details><summary>Posso pedir ajustes?</summary><p>Sim. A quantidade de rodadas fica combinada no orçamento, e a amostra no começo já resolve o estilo.</p></details>
+      <details><summary>Quanto custa?</summary><p>O valor depende da duração, do formato e do motion. Me mande um exemplo do que você quer e eu faço o orçamento.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><span>Pablo Henrique, editor de vídeo e motion</span><a href="#topo">Voltar ao topo</a></footer>
+
+<a class="zap" id="zap" hidden target="_blank" rel="noopener"></a>
+
+<dialog id="player" aria-labelledby="ptitulo">
+  <div class="tela"></div>
+  <div class="barra"><p><b id="ptitulo"></b><span id="pcliente"></span></p><button class="btn claro" id="fechar">Fechar</button></div>
+</dialog>
+
+<script src="config.js"></script>
+<script src="videos.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
