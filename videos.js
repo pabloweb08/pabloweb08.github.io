@@ -33,14 +33,14 @@ window.VIDEOS = [
     "youtube": ""
   },
   {
-    "id": "canal-claude",
-    "secao": "youtube",
-    "titulo": "Um canal feito só com o Claude",
-    "descricao": "Abertura com números e textos em 3D",
-    "cliente": "Channels Educação",
+    "id": "minecraft-ep3",
+    "titulo": "Virei o avatar do Naruto",
+    "descricao": "Gameplay de Minecraft com motion 3D",
+    "cliente": "Bruninho",
     "formato": "horizontal",
-    "duracao": "0:30",
-    "youtube": ""
+    "duracao": "0:33",
+    "youtube": "",
+    "secao": "youtube"
   },
   {
     "id": "bilionarios-florida",
